@@ -32,3 +32,13 @@ console.log(getLoginResult('random_user'));       // invalid
 console.log(formatPrice(9.5));                    // $9.50
 
 
+const isPassing = (score) => {
+    if (score >= 40) {
+        return true;
+    }
+    else {
+        return false;
+    }
+};
+console.log(isPassing(40));
+console.log(isPassing(39));

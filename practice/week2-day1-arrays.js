@@ -1,0 +1,11 @@
+const cart = ['Backpack', 'Bike Light'];
+cart.push ('Bolt T-Shirt');
+console.log(cart);
+console.log(cart.length);
+console.log(cart[cart.length - 1]);
+console.log(cart.includes('Jacket'));
+console.log(cart.indexOf('Bike Light'));
+cart.pop();
+console.log(cart);
+const newCart = cart.slice(0, 1);
+console.log (newCart,cart);
